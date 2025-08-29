@@ -1,0 +1,12 @@
+API_KEY=1f2b30b2207e5965ec964c8edb4bbef0
+SITE_KEY=6Lc7b8EbAAAAAJK2WIu8i-GTgpGVfK307W9uwtyC
+TARGET_URL=https://portalpagosempresa.claro.com.co/index.php?view=vistas/personal/claro/multipagos/inicio.php&id_objeto=
+
+USE_PROXY=True
+PROXY_HOST=gw.dataimpulse.com
+PROXY_PORT=10000,10099
+PROXY_USER=8683bb85afa99280ffca
+PROXY_PASS=da4124e7dbcfa72d
+
+GUARDAR=true
+VALOR=1000,1500
